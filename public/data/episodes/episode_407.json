@@ -1,15 +1,205 @@
 {
   "title": "407: Trend Bassotto",
   "number": 407,
-  "main": [],
-  "menews": [],
-  "lorrowap": [],
+  "main": [
+    {
+      "author": "Sio",
+      "description": "Sio gioca (?) a GTA VI",
+      "tags": [
+        "videogames"
+      ],
+      "timestamp": {
+        "hours": 0,
+        "minutes": 20,
+        "seconds": 50
+      },
+      "pizza": {
+        "slices": 10,
+        "description": "Pizza con la cocaina e i soldi"
+      }
+    }
+  ],
+  "menews": [
+    {
+      "author": "Sio",
+      "description": "L’insultario Bresciano - Italiano di Auroro Borealo",
+      "tags": [
+        "libri"
+      ],
+      "timestamp": {
+        "hours": 0,
+        "minutes": 0,
+        "seconds": 2
+      }
+    },
+    {
+      "author": "Sio",
+      "description": "Il film del Barone Rampante",
+      "tags": [
+        "libri","film"
+      ],
+      "timestamp": {
+        "hours": 0,
+        "minutes": 7,
+        "seconds": 0
+      }
+    },
+    {
+      "author": "Sio",
+      "description": "Volvy's Adventure: Reslimed - Launch Trailer + la fama di GTA VI",
+      "tags": [
+        "videogames"
+      ],
+      "timestamp": {
+        "hours": 0,
+        "minutes": 11,
+        "seconds": 45
+      }
+    },
+    {
+      "author": "Sio",
+      "description": "La Panda 4x4 dell‘87 in Forza Horizon 6",
+      "tags": [
+        "videogames"
+      ],
+      "timestamp": {
+        "hours": 0,
+        "minutes": 13,
+        "seconds": 25
+      }
+    },
+    {
+      "author": "Sio",
+      "description": "Slow Horses rinnovato fino alla decima stagione",
+      "tags": [
+        "serie"
+      ],
+      "timestamp": {
+        "hours": 0,
+        "minutes": 13,
+        "seconds": 55
+      }
+    }
+  ],
+  "lorrowap": [
+    {
+      "author": "Lorro",
+      "description": "I difetti del Pad della 8BitDo",
+      "tags": [
+        "tech","videogames"
+      ],
+      "timestamp": {
+        "hours": 0,
+        "minutes": 2,
+        "seconds": 20
+      }
+    },
+    {
+      "author": "Lorro",
+      "description": "Per Lorro finire i giochi non é sempre necessario",
+      "tags": [
+        "videogames"
+      ],
+      "timestamp": {
+        "hours": 0,
+        "minutes": 3,
+        "seconds": 40
+      }
+    },
+    {
+      "author": "Sio",
+      "description": "Goodreads e Hardcover",
+      "tags": [
+        "libri"
+      ],
+      "timestamp": {
+        "hours": 0,
+        "minutes": 4,
+        "seconds": 50
+      }
+    },
+    {
+      "author": "Sio",
+      "description": "Ao3",
+      "tags": [
+        "libri","siti-internet"
+      ],
+      "timestamp": {
+        "hours": 0,
+        "minutes": 4,
+        "seconds": 50
+      }
+    },
+    {
+      "author": "Sio",
+      "description": "La trilogia degli antenati di Calvino (il Visconte Dimezzato, il Barone Rampante, il Cavaliere Inesistente)",
+      "tags": [
+        "libri"
+      ],
+      "timestamp": {
+        "hours": 0,
+        "minutes": 9,
+        "seconds": 30
+      }
+    },
+    {
+      "author": "Lorro",
+      "description": "La guida assistita di Tesla in Italia",
+      "tags": [
+        "tech"
+      ],
+      "timestamp": {
+        "hours": 0,
+        "minutes": 10,
+        "seconds": 15
+      }
+    }
+  ],
   "dolcetto": [],
   "amaro": [],
-  "lore": [],
+  "impizioni": [
+    {
+      "author": "Lorro",
+      "description": "Red Dead Redemption 2",
+      "tags": [
+        "videogames","sioddisfatto"
+      ],
+      "timestamp": {
+        "hours": 0,
+        "minutes": 14,
+        "seconds": 45
+      }
+    },
+    {
+      "author": "Lorro",
+      "description": "Jaadugar - Una strega in Mongolia",
+      "tags": [
+        "anime","manga","sioddisfatto"
+      ],
+      "timestamp": {
+        "hours": 0,
+        "minutes": 31,
+        "seconds": 5
+      }
+    }
+  ],
+  "lore": [    
+  {
+      "author": "Nick",
+      "description": "Puntata senza Nick",
+      "tags": [
+        "hosts"
+      ],
+      "timestamp": {
+        "hours": 0,
+        "minutes": 0,
+        "seconds": 1
+      }
+    }
+  ],
   "others": [],
   "meta": {
-    "user": null,
+    "user": "PePPPeroni",
     "date": "2026-11-27T10:07:41.398Z"
   }
 }
