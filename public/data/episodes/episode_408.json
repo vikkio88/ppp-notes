@@ -1,15 +1,111 @@
 {
   "title": "408: Live @ MGW 2026",
   "number": 408,
-  "main": [],
+  "main": [
+    {
+      "author": "Auroro Borealo",
+      "description": "Dal progetto libri brutti di Auroro Borealo: Dove andiamo a ballare stasera di Gianni de Michelis, Confessioni di un ginecologo 85enne, Muoviti anziano se vuoi vivere a lungo in salute e serenità, Atlante Emorroidi, Scorreggiare meglio di Daria Tromba, Il libro brutto dei libri brutti, Curarsi con il vino, Gesú bambino e i ragni, Cristagram, Cristiano? No grazie… però, Chesú Cristo, Impara il Judo con Putin, I grandi delitti italiani da colorare, I fumetti del Leghista, Il libro per bambini di Giulio Andreotti, Mi esprimo con l’arte, Sara: ho Goduto (romanzo), Cone ho sedotto 11mila donne (autobiografia di un vigile urbano romano), Come sedurre una cattolica sul cammino di Compostela, Achei il prezzo é giusto: l’Odissea: ricordavo tutto omero sbagliato",
+      "tags": [
+        "libri"
+      ],
+      "timestamp": {
+        "hours": 0,
+        "minutes": 2,
+        "seconds": 0
+      }
+    },
+    {
+      "author": "Auroro Borealo",
+      "description": "Election Day 2067 di Mauro Repetto (883)",
+      "tags": [
+        "libri"
+      ],
+      "timestamp": {
+        "hours": 0,
+        "minutes": 17,
+        "seconds": 20
+      },
+      "pizza": {
+        "slices": 9,
+        "description": "Pizza con ananas e glassa di Paloma"
+      }
+    },
+    {
+      "author": "Sio",
+      "description": "Vari libri non piaciuti e non piaciuti a Sio + Super Mario Bros (libro tratto dalla sceneggiatura del film)",
+      "tags": [
+        "libri","videogames","nintendo","film","animazione"
+      ],
+      "timestamp": {
+        "hours": 0,
+        "minutes": 26,
+        "seconds": 50
+      },
+      "pizza": {
+        "slices": 6,
+        "description": "Margherita con una fetta di basilico"
+      }
+    },
+    {
+      "author": "Lorro",
+      "description": "Pagemaster",
+      "tags": [
+        "film"
+      ],
+      "timestamp": {
+        "hours": 0,
+        "minutes": 41,
+        "seconds": 45
+      },
+      "pizza": {
+        "slices": 5,
+        "description": "5 fette espresse in 3,5 libri su 7 di Election Day 2067"
+      }
+    }
+  ],
   "menews": [],
   "lorrowap": [],
   "dolcetto": [],
   "amaro": [],
-  "lore": [],
+  "lore": [
+    {
+      "author": "Nick",
+      "description": "Puntata senza Nick",
+      "tags": [
+        "hosts"
+      ],
+      "timestamp": {
+        "hours": 0,
+        "minutes": 0,
+        "seconds": 1
+      }
+    },
+    {
+      "author": "Auroro Borealo",
+      "description": "Puntata live dalla Milano Games Week con Auroro Borealo",
+      "tags": [
+        "hosts", "eventi"
+      ],
+      "timestamp": {
+        "hours": 0,
+        "minutes": 0,
+        "seconds": 2
+      }
+    },
+    {
+      "author": "Lorro",
+      "description": "La tradizionale slide di nick nelle live (rubata da Lorro)",
+      "tags": [],
+      "timestamp": {
+        "hours": 0,
+        "minutes": 4,
+        "seconds": 25
+      }
+    }
+  ],
   "others": [],
   "meta": {
-    "user": null,
+    "user": "PePPPeroni",
     "date": "2026-12-04T12:32:21.268Z"
   }
 }
