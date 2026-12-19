@@ -1,15 +1,139 @@
 {
   "title": "409: Gianmaria Robocop",
   "number": 409,
-  "main": [],
-  "menews": [],
-  "lorrowap": [],
+  "main": [
+    {
+      "author": "Nick",
+      "description": "Ocarina of Time Remake",
+      "tags": [
+        "film"
+      ],
+      "timestamp": {
+        "hours": 0,
+        "minutes": 12,
+        "seconds": 20
+      },
+      "pizza": {
+        "slices": 10,
+        "description": "Margherita con una foglia di basilico sopra"
+      }
+    },
+    {
+      "author": "Lorro",
+      "description": "You can see everything",
+      "tags": [
+        "film"
+      ],
+      "timestamp": {
+        "hours": 0,
+        "minutes": 25,
+        "seconds": 40
+      },
+      "pizza": {
+        "slices": 8,
+        "description": "Pizza con caviale salmone e panna acida"
+      }
+    },
+    {
+      "author": "Nick",
+      "description": "Nonnas",
+      "tags": [
+        "film"
+      ],
+      "timestamp": {
+        "hours": 0,
+        "minutes": 39,
+        "seconds": 15
+      },
+      "pizza": {
+        "slices": 3,
+        "description": "Marinara con sopra la testa di un capretto intero"
+      }
+    }
+  ],
+  "menews": [      
+    {
+      "author": "Lorro",
+      "description": "L’annuncio del DLC gratuito di Silksong, Sea of Sorrow + tre giochi di amici del Team Cherry",
+      "tags": [
+        "videogames","hollow-knight"
+      ],
+      "timestamp": {
+        "hours": 0,
+        "minutes": 4,
+        "seconds": 25
+      }
+    },
+    {
+      "author": "Nick",
+      "description": "La distribuzione di You can see everything",
+      "tags": [
+        "film"
+      ],
+      "timestamp": {
+        "hours": 0,
+        "minutes": 10,
+        "seconds": 0
+      }
+    }
+  ],
+  "lorrowap": [
+      {
+      "author": "Nick",
+      "description": "La Lore dei baffi di Luigi",
+      "tags": [
+        "film", "animazione", "nintendo", "libri"
+      ],
+      "timestamp": {
+        "hours": 0,
+        "minutes": 3,
+        "seconds": 0
+      }
+    },
+      {
+      "author": "Lorro",
+      "description": "Pagemaster",
+      "tags": [
+        "film"
+      ],
+      "timestamp": {
+        "hours": 0,
+        "minutes": 9,
+        "seconds": 25
+      }
+    },
+      {
+      "author": "Lorro",
+      "description": "Sea of Stars",
+      "tags": [
+        "videogames"
+      ],
+      "timestamp": {
+        "hours": 0,
+        "minutes": 10,
+        "seconds": 40
+      }
+    }
+  ],
   "dolcetto": [],
   "amaro": [],
-  "lore": [],
+  "lore": [
+    {
+      "author": "Sio",
+      "description": "Puntata senza Sio",
+      "tags": [
+        "hosts"
+      ],
+      "timestamp": {
+        "hours": 0,
+        "minutes": 0,
+        "seconds": 1
+      }
+    }
+  ],
   "others": [],
   "meta": {
-    "user": null,
+    "user": "PePPPeroni",
     "date": "2026-12-11T09:03:08.195Z"
   }
 }

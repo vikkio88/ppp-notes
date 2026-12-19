@@ -1,19 +1,117 @@
 {
   "title": "301: Flauna",
-  "menews": [],
-  "lorrowap": [],
+  "menews": [
+    {
+      "author": "Lorro",
+      "description": "Evangelion: un gioco spin off sul golf",
+      "tags": [
+        "anime",
+        "videogames"],
+      "timestamp": {
+        "hours": 0,
+        "minutes": 8,
+        "seconds": 35
+      }
+    },
+    {
+      "author": "Nick",
+      "description": "Le nuove grafiche di Francesco Guarnaccia per PPP sostituiscono quelle del Dottor Pira",
+      "tags": [],
+      "timestamp": {
+        "hours": 0,
+        "minutes": 10,
+        "seconds": 20
+      }
+    },
+    {
+      "author": "Sio",
+      "description": "Il Nintendo Direct: l’update di Balatro e Pizza Tower su Switch",
+      "tags": [],
+      "timestamp": {
+        "hours": 0,
+        "minutes": 12,
+        "seconds": 0
+      }
+    }
+  ],
+  "lorrowap": [
+      {
+      "author": "Lorro",
+      "description": "Rebel Moon",
+      "tags": ["film"],
+      "timestamp": {
+        "hours": 0,
+        "minutes": 11,
+        "seconds": 0
+      }
+    },
+    {
+      "author": "Nick",
+      "description": "Thank goodness you are here",
+      "tags": ["videogames"],
+      "timestamp": {
+        "hours": 0,
+        "minutes": 13,
+        "seconds": 30
+      }
+    }
+  ],
   "main": [
     {
       "author": "Lorro",
-      "description": "Scavengers reign",
+      "description": "Scavengers Reign",
+      "tags": [
+        "film"
+      ],
+      "timestamp": {
+        "hours": 0,
+        "minutes": 15,
+        "seconds": 5
+      },
       "pizza": {
         "slices": 6.5,
         "description": "Marinara un po' blanda, fotogenica"
       }
     },
     {
+      "author": "Sio",
+      "description": "The Bezzle di Cory Doctorow",
+      "tags": [
+        "libri"
+      ],
+      "timestamp": {
+        "hours": 0,
+        "minutes": 29,
+        "seconds": 5
+      },
+      "pizza": {
+        "slices": 7.5,
+        "description": "Pizza bianca con solo mozzarella ma buonissima"
+      }
+    },
+    {
+      "author": "lorro",
+      "description": "Spin-off di internet Time di Lorro",
+      "tags": [
+        "internet-time"
+      ],
+      "timestamp": {
+        "hours": 0,
+        "minutes": 37,
+        "seconds": 10
+      }
+    },
+    {
       "author": "Nick",
       "description": "The Elephant man",
+      "tags": [
+        "film"
+      ],
+      "timestamp": {
+        "hours": 0,
+        "minutes": 40,
+        "seconds": 50
+      },
       "pizza": {
         "slices": 8,
         "description": "Pizza cacio e pepe strana, base con ghiaccio in forno, pecorino e pepe sopra"
@@ -25,7 +123,7 @@
   "lore": [],
   "others": [],
   "meta": {
-    "user": "giudycorda",
+    "user": ["PePPPeroni","giudycorda"],
     "date": "2025-09-28T19:57:39.781Z"
   },
   "number": 301

@@ -1,0 +1,252 @@
+{
+  "title": "410: Lady Sgagarsi",
+  "number": 410,
+  "main": [
+    {
+      "author": "Nick",
+      "description": "You can see everything",
+      "tags": [
+        "film"
+      ],
+      "timestamp": {
+        "hours": 0,
+        "minutes": 41,
+        "seconds": 0
+      },
+      "pizza": {
+        "slices": 10}
+    },
+    {
+      "author": "Nick",
+      "description": "L’odissea di Nolan",
+      "tags": [
+        "film"
+      ],
+      "timestamp": {
+        "hours": 0,
+        "minutes": 46,
+        "seconds": 20
+      },
+      "tenPizze": true
+    }
+  ],
+  "menews": [      
+    {
+      "author": "Lorro",
+      "description": "TGA: la Beta di Monster Hunter Ascendance",
+      "tags": [
+        "videogames","monster-hunter"
+      ],
+      "timestamp": {
+        "hours": 0,
+        "minutes": 9,
+        "seconds": 25
+      }
+    },
+    {
+      "author": "Lorro",
+      "description": "TGA: il trailer di The Witcher 4 con Lady Gaga + rant di Nick sullo star power nei giochi",
+      "tags": [
+        "videogames"
+      ],
+      "timestamp": {
+        "hours": 0,
+        "minutes": 10,
+        "seconds": 10
+      }
+    },
+    {
+      "author": "Sio",
+      "description": "TGA: i furry in Kingdom Hearts + l’unione di universi di Final Fantasy VII",
+      "tags": [
+        "videogames"
+      ],
+      "timestamp": {
+        "hours": 0,
+        "minutes": 17,
+        "seconds": 0
+      }
+    },
+    {
+      "author": "Sio",
+      "description": "TGA: l’annuncio del nuovo Ace Attorney",
+      "tags": [
+        "videogames"
+      ],
+      "timestamp": {
+        "hours": 0,
+        "minutes": 18,
+        "seconds": 0
+      }
+    },
+    {
+      "author": "Sio",
+      "description": "La musica e il protagonista di Persona 6",
+      "tags": [
+        "videogames"
+      ],
+      "timestamp": {
+        "hours": 0,
+        "minutes": 20,
+        "seconds": 10
+      }
+    },
+    {
+      "author": "Nick",
+      "description": "TGA: House House (Big Walk e Untitled Goose Game) che boicottano Microsoft",
+      "tags": [
+        "videogames","politica"
+      ],
+      "timestamp": {
+        "hours": 0,
+        "minutes": 21,
+        "seconds": 45
+      }
+    },
+    {
+      "author": "Sio",
+      "description": "TGA: Zelda Ocarina of time remake",
+      "tags": [
+        "videogames","zelda"
+      ],
+      "timestamp": {
+        "hours": 0,
+        "minutes": 26,
+        "seconds": 35
+      }
+    },
+    {
+      "author": "Lorro",
+      "description": "TGA: GTA VI game of the year",
+      "tags": [
+        "videogames"
+      ],
+      "timestamp": {
+        "hours": 0,
+        "minutes": 27,
+        "seconds": 45
+      }
+    },
+    {
+      "author": "Nick",
+      "description": "Categoria per botteghino più grande ai Golden Globe",
+      "tags": [
+        "golden-globes"
+      ],
+      "timestamp": {
+        "hours": 0,
+        "minutes": 28,
+        "seconds": 55
+      }
+    },
+    {
+      "author": "Sio",
+      "description": "Asobi non può più essere usata perché Sony ha chiuso le connessioni",
+      "tags": [
+        "videogames"
+      ],
+      "timestamp": {
+        "hours": 0,
+        "minutes": 29,
+        "seconds": 35
+      }
+    }
+],
+  "lorrowap": [
+    {
+      "author": "Lorro",
+      "description": "Il proverbio A tavola non si invecchia di Nonnas",
+      "tags": [
+        "film"
+      ],
+      "timestamp": {
+        "hours": 0,
+        "minutes": 3,
+        "seconds": 15
+      }
+    },
+    {
+      "author": "Nick",
+      "description": "The Messenger e Sea of Stars",
+      "tags": [
+        "videogames"
+      ],
+      "timestamp": {
+        "hours": 0,
+        "minutes": 5,
+        "seconds": 55
+      }
+    },
+    {
+      "author": "Sio",
+      "description": "Totoro a teatro + La strega Rossella a teatro",
+      "tags": [
+        "animazione","film","teatro"
+      ],
+      "timestamp": {
+        "hours": 0,
+        "minutes": 32,
+        "seconds": 55
+      }
+    },
+    {
+      "author": "Lorro",
+      "description": "Elon Musk “top gamer” di Path of Exile 2",
+      "tags": [
+        "videogames","politica"
+      ],
+      "timestamp": {
+        "hours": 0,
+        "minutes": 35,
+        "seconds": 20
+      }
+    },
+    {
+      "author": "Nick",
+      "description": "Sirat (anche a 48:10)",
+      "tags": [
+        "film"
+      ],
+      "timestamp": {
+        "hours": 0,
+        "minutes": 45,
+        "seconds": 0
+      }
+    }
+  ],
+  "dolcetto": [],
+  "amaro": [
+    {
+      "author": "Nick",
+      "description": "Il cibo giapponese anti vegano",
+      "tags": [
+        "cibo"
+      ],
+      "timestamp": {
+        "hours": 0,
+        "minutes": 50,
+        "seconds": 15
+      }
+    }
+  ],
+  "lore": [],
+  "others": [],
+  "impizioni": [
+      {
+      "author": "Lorro",
+      "description": "La 1.0 di Path of Exile 2",
+      "tags": [
+        "videogames","sioddisfatto"
+      ],
+      "timestamp": {
+        "hours": 0,
+        "minutes": 36,
+        "seconds": 25
+      }
+    }
+  ],
+  "meta": {
+    "user": "PePPPeroni",
+    "date": "2026-12-11T09:03:08.195Z"
+  }
+}
